@@ -759,7 +759,7 @@ checksum = "b39abd59bf32521c7f2301b52d05a6a2c975b6003521cbd0c6dc1582f0a22104"
 [[package]]
 name = "vericto-engine"
 version = "4.3.0"
-source = "git+https://github.com/vericto/vericto-engine?tag=v4.3.0#7382d68fde4e174cc5c7cd5204dc065ac7f6ffa4"
+source = "git+https://github.com/vericto/engine?tag=v4.3.0#7382d68fde4e174cc5c7cd5204dc065ac7f6ffa4"
 dependencies = [
  "pg_query",
  "serde",

@@ -14,7 +14,7 @@ license = "Apache-2.0"
 # The engine tag the measured proxy pins (vericto-proxy 4.14.x: v4.3.0, 42 rules),
 # so evaluation-only figures, the stub's rules and the proxy agree by construction.
 [dependencies]
-vericto-engine = { git = "https://github.com/vericto/vericto-engine", tag = "v4.3.0" }
+vericto-engine = { git = "https://github.com/vericto/engine", tag = "v4.3.0" }
 serde_json = "1"
 
 [profile.release]
