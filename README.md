@@ -1,6 +1,10 @@
 # vericto-bench
 
-A reproducible benchmark of what [vericto-proxy](https://github.com/vericto/vericto-proxy)
+> Answers the question you should ask before putting a proxy in front of your
+> database: what does it cost? Measures it, in your own AWS account, and hands
+> you the raw data rather than a number to trust.
+
+It measures what [vericto-proxy](https://github.com/vericto/proxy)
 adds to the path between an application and its PostgreSQL or MySQL database:
 latency (as curves against offered load), CPU cost per 1,000 queries per second,
 and per-byte cost of large results. It runs the same workloads against the direct

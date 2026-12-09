@@ -34,7 +34,7 @@ High-priority issues for this repository include:
   800 Mbps in aggregate without the guard aborting it.
 
 Vulnerabilities in vericto-proxy itself go to
-[vericto-proxy](https://github.com/vericto/vericto-proxy/security); we route
+[vericto-proxy](https://github.com/vericto/proxy/security); we route
 reports to the right repository.
 
 ## Disclosure process
